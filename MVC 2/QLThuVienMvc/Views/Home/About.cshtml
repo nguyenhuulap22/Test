@@ -1,0 +1,178 @@
+﻿@{
+    ViewData["Title"] = "Giới thiệu thành viên";
+}
+
+<style>
+    .about-title {
+        text-align: center;
+        margin-bottom: 35px;
+    }
+
+        .about-title h2 {
+            font-weight: 700;
+            color: #212529;
+        }
+
+        .about-title p {
+            color: #6c757d;
+            font-size: 17px;
+        }
+
+    .member-card {
+        border: none;
+        border-radius: 20px;
+        box-shadow: 0 8px 22px rgba(0,0,0,0.1);
+        transition: 0.3s;
+        height: 100%;
+        overflow: hidden;
+    }
+
+        .member-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 14px 30px rgba(0,0,0,0.16);
+        }
+
+    .member-header {
+        background: linear-gradient(135deg, #0d6efd, #6610f2);
+        height: 90px;
+    }
+
+    .avatar {
+        width: 95px;
+        height: 95px;
+        border-radius: 50%;
+        overflow: hidden;
+        background: white;
+        border: 5px solid white;
+        margin: -48px auto 15px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    }
+
+        .avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+    .member-name {
+        font-weight: 700;
+        margin-bottom: 5px;
+    }
+
+    .member-id {
+        color: #6c757d;
+        margin-bottom: 10px;
+    }
+
+    .member-role {
+        display: inline-block;
+        padding: 6px 16px;
+        border-radius: 50px;
+        background-color: #e7f1ff;
+        color: #0d6efd;
+        font-weight: 600;
+        font-size: 14px;
+        margin-bottom: 15px;
+    }
+
+    .member-desc {
+        color: #495057;
+        font-size: 15px;
+        line-height: 1.6;
+    }
+</style>
+
+<div class="about-title">
+    <h2>Giới thiệu thành viên nhóm</h2>
+    <p>Danh sách 5 thành viên tham gia thực hiện đề tài</p>
+</div>
+
+<div class="row g-4 justify-content-center">
+
+    <div class="col-md-4">
+        <div class="card member-card text-center">
+            <div class="member-header"></div>
+            <div class="card-body">
+                <div class="avatar">
+                    <img src="~/images/members/lam.png" alt="Nguyễn Nhứt Lâm" />
+                </div>
+                <h5 class="member-name">Nguyễn Nhứt Lâm</h5>
+                <p class="member-id">MSSV: 49.01.104.080</p>
+                <span class="member-role">Backend + Database</span>
+                <p class="member-desc">
+                    Phụ trách tạo project, import database và xây dựng mô hình dữ liệu bằng Entity Framework Core.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card member-card text-center">
+            <div class="member-header"></div>
+            <div class="card-body">
+                <div class="avatar">
+                    <img src="~/images/members/nam.png" alt="Hoàng Trung Nam" />
+                </div>
+                <h5 class="member-name">Hoàng Trung Nam</h5>
+                <p class="member-id">MSSV: 44.01.104.145</p>
+                <span class="member-role">Quản lý sách</span>
+                <p class="member-desc">
+                    Phụ trách chức năng xem danh sách, thêm, sửa, xóa sách và xử lý upload ảnh bìa sách.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card member-card text-center">
+            <div class="member-header"></div>
+            <div class="card-body">
+                <div class="avatar">
+                    <img src="~/images/members/huy.png" alt="Diệp Quang Huy" />
+                </div>
+                <h5 class="member-name">Diệp Quang Huy</h5>
+                <p class="member-id">MSSV: 49.01.104.050</p>
+                <span class="member-role">Phiếu mượn</span>
+                <p class="member-desc">
+                    Phụ trách lập phiếu mượn sách, xử lý dữ liệu mượn sách và hiển thị thông tin phiếu mượn.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card member-card text-center">
+            <div class="member-header"></div>
+            <div class="card-body">
+                <div class="avatar">
+                    <img src="~/images/members/tai.png" alt="Liêu Lâm Tài" />
+                </div>
+                <h5 class="member-name">Liêu Lâm Tài</h5>
+                <p class="member-id">MSSV: 48.01.104.116</p>
+                <span class="member-role">Truy vấn dữ liệu</span>
+                <p class="member-desc">
+                    Phụ trách xây dựng các trang truy vấn, thống kê sách theo nhà xuất bản và chi tiết phiếu mượn.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card member-card text-center">
+            <div class="member-header"></div>
+            <div class="card-body">
+                <div class="avatar">
+                    <img src="~/images/members/lap.png" alt="Nguyễn Hữu Lập" />
+                </div>
+                <h5 class="member-name">Nguyễn Hữu Lập</h5>
+                <p class="member-id">MSSV: 49.01.104.082</p>
+                <span class="member-role">Giao diện + Kiểm thử</span>
+                <p class="member-desc">
+                    Phụ trách chỉnh giao diện, kiểm thử chức năng, chụp hình kết quả và hỗ trợ hoàn thiện báo cáo nộp bài.
+                </p>
+            </div>
+        </div>
+    </div>
+
+</div>
